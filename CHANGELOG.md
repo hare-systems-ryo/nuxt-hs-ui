@@ -1,6 +1,18 @@
 # Changelog
 
 
+## v5.1.4
+
+[compare changes](https://github.com/hare-systems-ryo/nuxt-hs-ui/compare/v5.1.3...v5.1.4)
+
+### 🏡 Chore
+
+- Remove pnpm-only .npmrc settings ([0f1bb36](https://github.com/hare-systems-ryo/nuxt-hs-ui/commit/0f1bb36))
+
+### ❤️ Contributors
+
+- Hare-systems-ryo ([@hare-systems-ryo](https://github.com/hare-systems-ryo))
+
 ## v5.1.3
 
 [compare changes](https://github.com/hare-systems-ryo/nuxt-hs-ui/compare/v5.1.2...v5.1.3)
