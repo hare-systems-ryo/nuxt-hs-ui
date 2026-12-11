@@ -8,10 +8,10 @@
     "generate": "nuxi generate"
   },
   "dependencies": {
-    "nuxt": "^4.7.0"
+    "nuxt": "^4.7.1"
   },
   "devDependencies": {
-    "@nuxt/ui": "^4.13.1",
+    "@nuxt/ui": "^4.13.2",
     "@vueuse/nuxt": "^15.1.0",
     "@vueuse/core": "^15.1.0",
     "pinia": "^4.1.0",
